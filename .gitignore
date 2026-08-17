@@ -1,0 +1,26 @@
+# Local configuration and secrets
+customer-values.env
+*.env
+*.env.*
+!*.env.example
+.envrc
+*token*
+*credentials*
+*secret*
+clusteronbordingcommand.txt
+keyandclusterid.txt
+
+# Cloud and Kubernetes credentials/state
+.aws/
+.kube/
+*.kubeconfig
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+
+# Generated and local artifacts
+*.log
+*.tmp
+.DS_Store
+node_modules/
+

@@ -1,0 +1,4 @@
+9454d28208d587d35668b3b2466662aee01b5978aeb92c83409dadb3f9fec2c9  castai-eks-onboarding-customer-managed-iam.sh
+5b020e783ad0a6b6d30fd1b12d6c8085d8808ab02f8c8dd3fca3a00c0ba30d37  connect-and-enable-castai-customer-managed-iam.sh
+d85fbe80fb728b66156fcd0bbc57d0ad2cf33e814ca3d192ab206a0b7d2e8576  run-customer-managed-iam-onboarding.sh
+feff1bb8780b388afe99d2ece5d22b32f6f5420257c25cba30b2f78b502adbae  security-team-create-iam.sh
