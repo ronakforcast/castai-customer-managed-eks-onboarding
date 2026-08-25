@@ -9,6 +9,10 @@ There are two participants:
 
 Complete the steps in the order shown. Do not begin full onboarding until every security-team verification passes.
 
+## Terraform alternative
+
+A Terraform implementation is available in [`terraform/`](./terraform). It is designed for customers who already have an EKS cluster and prefer Terraform over shell scripts for IAM and CAST AI component installation. See [`terraform/ONBOARDING-GUIDE.md`](./terraform/ONBOARDING-GUIDE.md) for the step-by-step guide.
+
 ## Package contents
 
 Keep all these files in the same directory:

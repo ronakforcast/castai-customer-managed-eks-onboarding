@@ -1,0 +1,36 @@
+# AWS / EKS
+aws_account_id            = "123456789012"
+aws_region                = "eu-west-1"
+eks_cluster_name          = "my-cluster"
+vpc_id                    = "vpc-0abc1234567890def"
+private_subnets           = ["subnet-0abc123", "subnet-0def456", "subnet-0ghi789"]
+cluster_security_group_id = "sg-0abc123"
+
+# CAST AI tokens and discovery outputs
+# Paste your CAST AI API token below (available from the CAST AI console).
+castai_api_token = "castai_v1_..."
+castai_api_url   = "https://api.cast.ai"
+castai_grpc_url  = "grpc.cast.ai:443"
+# KVISOR gRPC endpoint may differ per environment; confirm in the CAST AI docs.
+castai_kvisor_grpc_url = "kvisor.prod-master.cast.ai:443"
+
+castai_cluster_id        = "12345678-abcd-1234-efgh-123456789012"
+castai_aws_principal_arn = "arn:aws:iam::314064072940:user/castai-eks-user"
+
+# Pre-created IAM resources (from terraform/security-team outputs)
+castai_role_name             = "castai-eks-my-cluster"
+castai_policy_arn            = "arn:aws:iam::123456789012:policy/CastEKSPolicy-my-cluster"
+castai_inline_policy_name    = "castai-user-policy-my-cluster"
+castai_node_role_name        = "cast-my-cluster-eks-12345678"
+castai_instance_profile_name = "cast-my-cluster-eks-12345678"
+
+# Feature flags
+install_umbrella             = true
+install_autoscaler           = true
+install_workload_autoscaler  = true
+install_pod_mutator          = true
+install_security_agent       = true
+install_pod_pinner           = true
+install_kentroller           = false
+install_nvidia_device_plugin = false
+install_live_migration       = false

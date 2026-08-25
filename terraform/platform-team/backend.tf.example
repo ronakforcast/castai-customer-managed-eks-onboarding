@@ -1,0 +1,12 @@
+# Copy this file to backend.tf and configure your own S3 bucket + DynamoDB table.
+# The platform team does NOT need access to the security-team state backend.
+#
+# terraform {
+#   backend "s3" {
+#     bucket         = "my-castai-terraform-state"
+#     key            = "platform-team/production-eu/terraform.tfstate"
+#     region         = "eu-west-1"
+#     encrypt        = true
+#     dynamodb_table = "my-castai-terraform-locks"
+#   }
+# }

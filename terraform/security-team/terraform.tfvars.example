@@ -1,0 +1,41 @@
+# Example tfvars for the security-team Terraform module.
+#
+# Usage:
+#   cd terraform/security-team
+#   terraform init
+#   terraform plan  -var-file="terraform.tfvars.example"
+#   terraform apply -var-file="terraform.tfvars.example"
+#
+# After `terraform apply`, copy the outputs into the platform-team
+# `terraform.tfvars`.
+
+# ----------------------------------------------------------------------------
+# Discovered from the platform team's `aws sts get-caller-identity` call.
+# ----------------------------------------------------------------------------
+aws_account_id = "123456789012"
+aws_region     = "eu-west-1"
+
+# ----------------------------------------------------------------------------
+# EKS cluster inputs. eks_vpc_id is sent to the security team by the
+# platform team; eks_cluster_name and the region are the same values the
+# platform team already knows.
+# ----------------------------------------------------------------------------
+eks_cluster_name = "my-cluster"
+eks_vpc_id       = "vpc-0abc1234567890def"
+
+# ----------------------------------------------------------------------------
+# Outputs of the discovery script run by the platform team:
+#   - CASTAI_CLUSTER_ID       -> castai_cluster_id
+#   - CASTAI_AWS_PRINCIPAL_ARN -> castai_aws_principal_arn
+# ----------------------------------------------------------------------------
+castai_cluster_id        = "12345678-abcd-1234-efgh-123456789012"
+castai_aws_principal_arn = "arn:aws:iam::314064072940:user/castai-eks-user"
+
+# ----------------------------------------------------------------------------
+# Optional overrides. Leave unset (null) to use the script defaults.
+# The node role name and instance profile name are NOT overridable; they
+# are computed locally as cast-<cluster_name:0:40>-eks-<cluster_id:0:8>.
+# ----------------------------------------------------------------------------
+# castai_role_name           = "castai-eks-my-cluster"
+# castai_policy_name         = "CastEKSPolicy-my-cluster"
+# castai_inline_policy_name  = "castai-user-policy-my-cluster"
